@@ -189,6 +189,7 @@
 | m2m                  | Mafia II - Multiplayer                           |                                                  |
 | m2o                  | Mafia II - Online                                |                                                  |
 | mbe                  | Minecraft: Bedrock Edition                       |                                                  |
+| mbw                  | Mount & Blade: Warband                           |                                                  |
 | medievalengineers    | Medieval Engineers                               | [Valve Protocol](#valve)                         |
 | mgm                  | Mumble - GT Murmur                               | [Notes](#mumble)                                 |
 | mindustry            | Mindustry                                        |                                                  |
