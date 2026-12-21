@@ -26,6 +26,7 @@
 | asa                  | Ark: Survival Ascended                           | [EOS Protocol](#epic)                            |
 | ase                  | Ark: Survival Evolved                            | [Valve Protocol](#valve)                         |
 | asr08                | Arca Sim Racing '08                              |                                                  |
+| assaultcube          | AssaultCube                                      |                                                  |
 | assettocorsa         | Assetto Corsa                                    |                                                  |
 | atlas                | Atlas                                            | [Valve Protocol](#valve)                         |
 | ats                  | American Truck Simulator                         | [Valve Protocol](#valve)                         |
@@ -56,6 +57,7 @@
 | brink                | Brink                                            | [Valve Protocol](#valve)                         |
 | brokeprotocol        | BROKE PROTOCOL                                   | [Notes](#brokeprotocol)                          |
 | c2d                  | CS2D                                             |                                                  |
+| c2s                  | Cube 2: Sauerbraten                              |                                                  |
 | c3db                 | Commandos 3: Destination Berlin                  |                                                  |
 | cacr                 | Command and Conquer: Renegade                    |                                                  |
 | cbu                  | Clive Barker's Undying                           |                                                  |
@@ -249,6 +251,7 @@
 | rallymasters         | Rally Masters                                    |                                                  |
 | rdkf                 | Rag Doll Kung Fu                                 | [Valve Protocol](#valve)                         |
 | rdr2r                | Red Dead Redemption 2 - RedM                     |                                                  |
+| redeclipse           | Red Eclipse                                      |                                                  |
 | redline              | Redline                                          |                                                  |
 | redorchestra         | Red Orchestra                                    |                                                  |
 | redorchestra2        | Red Orchestra 2                                  | [Valve Protocol](#valve)                         |
@@ -314,6 +317,7 @@
 | teamspeak3           | Teamspeak 3                                      | [Notes](#teamspeak3)                             |
 | terminus             | Terminus                                         |                                                  |
 | terrariatshock       | Terraria - TShock                                | [Notes](#terraria)                               |
+| tesseract            | Tesseract                                        |                                                  |
 | tfc                  | Team Fortress Classic                            | [Valve Protocol](#valve)                         |
 | theforest            | The Forest                                       | [Valve Protocol](#valve)                         |
 | thefront             | The Front                                        | [Valve Protocol](#valve)                         |
@@ -371,8 +375,6 @@
 
 * Cube Engine (cube):
     * Cube 1
-    * Assault Cube
-    * Cube 2: Sauerbraten
     * Blood Frontier
 * BFRIS
 * Call of Duty: Black Ops 1 and 2 (no documentation, may require rcon)
@@ -393,7 +395,6 @@
 * Pariah
 * Plain Sight
 * Purge Jihad
-* Red Eclipse
 * Red Faction
 * S.T.A.L.K.E.R. Clear Sky
 * Savage: The Battle For Newerth
