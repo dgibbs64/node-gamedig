@@ -176,6 +176,7 @@
 | insurgencysandstorm  | Insurgency: Sandstorm                            | [Valve Protocol](#valve)                         |
 | ironstorm            | Iron Storm                                       |                                                  |
 | jb0n                 | James Bond 007: Nightfire                        |                                                  |
+| jbe3                 | Jabroni Brawl: Episode 3                         | [Valve Protocol](#valve)                         |
 | jc2m                 | Just Cause 2 - Multiplayer                       |                                                  |
 | jc3m                 | Just Cause 3 - Multiplayer                       | [Valve Protocol](#valve)                         |
 | killingfloor         | Killing Floor                                    |                                                  |
@@ -186,6 +187,7 @@
 | kspd                 | Kerbal Space Program - DMP                       |                                                  |
 | l4d                  | Left 4 Dead                                      | [Valve Protocol](#valve)                         |
 | l4d2                 | Left 4 Dead 2                                    | [Valve Protocol](#valve)                         |
+| lomam                | Legends of Might and Magic                       |                                                  |
 | m2m                  | Mafia II - Multiplayer                           |                                                  |
 | m2o                  | Mafia II - Online                                |                                                  |
 | mbe                  | Minecraft: Bedrock Edition                       |                                                  |
@@ -240,9 +242,11 @@
 | projectzomboid       | Project Zomboid                                  | [Valve Protocol](#valve)                         |
 | pvak2                | Pirates, Vikings, and Knights II                 | [Valve Protocol](#valve)                         |
 | q3a                  | Quake 3: Arena                                   |                                                  |
+| q3r                  | Q3Rally                                          |                                                  |
 | quake                | Quake                                            |                                                  |
 | quake2               | Quake 2                                          |                                                  |
 | quake4               | Quake 4                                          |                                                  |
+| quakedarkplaces      | Quake DarkPlaces                                 |                                                  |
 | quakelive            | Quake Live                                       | [Valve Protocol](#valve)                         |
 | rainbowsix           | Rainbow Six                                      |                                                  |
 | rallisportchallenge  | RalliSport Challenge                             |                                                  |
@@ -277,6 +281,7 @@
 | shootmania           | Shootmania                                       | [Notes](#nadeo)                                  |
 | sin                  | SiN                                              |                                                  |
 | sinepisodes          | SiN Episodes                                     | [Valve Protocol](#valve)                         |
+| smokinguns           | Smokin' Guns                                     |                                                  |
 | sof                  | Soldier of Fortune                               |                                                  |
 | sof2                 | Soldier of Fortune 2                             |                                                  |
 | soldat               | Soldat                                           | [Notes](#soldat)                                 |
@@ -314,6 +319,7 @@
 | teamspeak3           | Teamspeak 3                                      | [Notes](#teamspeak3)                             |
 | terminus             | Terminus                                         |                                                  |
 | terrariatshock       | Terraria - TShock                                | [Notes](#terraria)                               |
+| tf2c                 | Team Fortress 2 Classified                       | [Valve Protocol](#valve)                         |
 | tfc                  | Team Fortress Classic                            | [Valve Protocol](#valve)                         |
 | theforest            | The Forest                                       | [Valve Protocol](#valve)                         |
 | thefront             | The Front                                        | [Valve Protocol](#valve)                         |
@@ -343,6 +349,7 @@
 | unrealtournament2004 | Unreal Tournament 2004                           |                                                  |
 | unrealtournament3    | Unreal Tournament 3                              |                                                  |
 | unturned             | unturned                                         | [Valve Protocol](#valve)                         |
+| unvanquished         | Unvanquished                                     |                                                  |
 | urbanterror          | Urban Terror                                     |                                                  |
 | v8sc                 | V8 Supercar Challenge                            |                                                  |
 | valheim              | Valheim                                          | [Notes](#valheim), [Valve Protocol](#valve)      |

@@ -5,6 +5,13 @@
 * Feat: The Cenozoic Era - Added support (#768)
 * Feat: VEIN - Added support (#768)
 * Feat: Mindustry - Added support (#768)
+* Feat: Jabroni Brawl: Episode 3 - Added support
+* Feat: Legends of Might and Magic - Added support
+* Feat: Q3Rally - Added support
+* Feat: Quake DarkPlaces - Added support
+* Feat: Smokin' Guns - Added support
+* Feat: Team Fortress 2 Classified - Added support
+* Feat: Unvanquished - Added support
 
 ## 5.3.3
 * Fix: ignore stale player list entries (By @cetteup #744)
