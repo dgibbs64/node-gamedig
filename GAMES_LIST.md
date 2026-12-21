@@ -97,6 +97,7 @@
 | dayz                 | DayZ                                             | [Notes](#dayz), [Valve Protocol](#valve)         |
 | dayzmod              | DayZ Mod                                         | [Valve Protocol](#valve)                         |
 | ddd                  | Dino D-Day                                       | [Valve Protocol](#valve)                         |
+| ddnet                | DDNet                                            |                                                  |
 | ddpt                 | Deadly Dozen: Pacific Theater                    |                                                  |
 | deathmatchclassic    | Deathmatch Classic                               | [Valve Protocol](#valve)                         |
 | deerhunter2005       | Deer Hunter 2005                                 |                                                  |
@@ -312,6 +313,7 @@
 | teamfortress2        | Team Fortress 2                                  | [Valve Protocol](#valve)                         |
 | teamspeak2           | Teamspeak 2                                      |                                                  |
 | teamspeak3           | Teamspeak 3                                      | [Notes](#teamspeak3)                             |
+| teeworlds            | Teeworlds                                        |                                                  |
 | terminus             | Terminus                                         |                                                  |
 | terrariatshock       | Terraria - TShock                                | [Notes](#terraria)                               |
 | tfc                  | Team Fortress Classic                            | [Valve Protocol](#valve)                         |
@@ -402,7 +404,6 @@
 * Star Wars Jedi Knight: Dark Forces II
 * Star Wars: X-Wing Alliance
 * Sum of All Fears
-* Teeworlds
 * Tibia ([Ref](https://github.com/Austinb/GameQ/blob/v3/src/GameQ/Protocols/Tibia.php))
 * Titanfall
 * Tribes 2

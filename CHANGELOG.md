@@ -5,6 +5,8 @@
 * Feat: The Cenozoic Era - Added support (#768)
 * Feat: VEIN - Added support (#768)
 * Feat: Mindustry - Added support (#768)
+* Feat: Teeworlds - Added support (#230)
+* Feat: DDNet - Added support (#691)
 
 ## 5.3.3
 * Fix: ignore stale player list entries (By @cetteup #744)
